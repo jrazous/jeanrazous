@@ -1,12 +1,15 @@
-+++
-date = 2018-12-18T13:18:19Z
-description = "Cet article s'inspire de l'article de Bill Cornell \"Opening to the vitality of unconscious experience\" (s'ouvrir à la vitalité de l'expérience inconsciente) dans lequel ce dernier nous invite à repenser les trois degrés de jeux psychologiques tels qu'Eric Berne les avait conceptualisés, pour les repenser en terme de diagnostic. "
-logo = "https://res.cloudinary.com/dpjfqut00/image/upload/v1544002147/mike-szczepanski-383929-unsplash.jpg"
-longtitle = ""
-notes = "> "
-title = "Les trois degrés : Un outil diagnostic précieux "
-
-+++
+---
+date: 2018-12-18T13:18:19.000Z
+title: "Les trois degrés : Un outil diagnostic précieux "
+longtitle: ""
+logo: https://res.cloudinary.com/dpjfqut00/image/upload/v1544002147/mike-szczepanski-383929-unsplash.jpg
+description: Cet article s'inspire de l'article de Bill Cornell "Opening to the
+  vitality of unconscious experience" (s'ouvrir à la vitalité de l'expérience
+  inconsciente) dans lequel ce dernier nous invite à repenser les trois degrés
+  de jeux psychologiques tels qu'Eric Berne les avait conceptualisés, pour les
+  repenser en terme de diagnostic.
+notes: "> "
+---
 
 Lorsque la thérapie échoue, certains thérapeutes mettent en avant les résistances et les mécanismes de défense du patient. Bill Cornell, comme beaucoup d’entre nous, avait été formé à cet idée rassurante que le thérapeute est celui qui sait, analyse et interprète  les difficultés du patient, pour ensuite les partager avec lui, pour l’aider à comprendre et, parfois, à changer. Cela peut fonctionner avec certains. Pas avec tous. Bill Cornell explique combien ses interventions avaient parfois plus pour but de soulager ses propres anxiétés et son besoin de faire, vestiges d’un passé personnel  encore mal compris. La vitalité de certains patients est si enfouie qu’**il est important de savoir à quel niveau le thérapeute doit travailler. C'est l'objet de cet article.**
 
