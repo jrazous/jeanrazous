@@ -6,8 +6,7 @@
 {{ $a := .Site.Data.accueil }}{{ $s := .Site.Data.paramsite }}
 <title>{{ $a.titre }} | {{ $s.title }}</title>
 <meta name="description" content="Accompagnement psychologique pour adultes et couples à Yverdon-les-Bains. Consultations au cabinet et à distance, en français et en anglais. Jean Razous.">
-<!-- TEST SEULEMENT : supprimer noindex avant la mise en production. -->
-<meta name="robots" content="noindex,nofollow">
+
 <link rel="canonical" href="{{ .Permalink }}">
 <link rel="icon" href="{{ "favicons/favicon.ico" | relURL }}">
 <link rel="stylesheet" href="{{ "css/accueil.css" | relURL }}">
