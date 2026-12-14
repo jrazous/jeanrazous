@@ -259,3 +259,32 @@ collections:
           required: false,
           hint: "Fait parti du menu de haut de page",
         }
+
+  - name: "accueil_refonte"
+    label: "Nouvelle page d'accueil"
+    files:
+      - name: "accueil"
+        label: "Contenu de l'accueil"
+        file: "data/accueil.json"
+        fields:
+          - {label: "Titre principal", name: "titre", widget: "string"}
+          - {label: "Introduction", name: "introduction", widget: "text"}
+          - {label: "Public et modalités", name: "public", widget: "text"}
+          - {label: "Photo principale", name: "image_lac", widget: "image"}
+          - {label: "Légende et crédit photo", name: "legende_hero", widget: "string"}
+          - {label: "Description de la photo", name: "alt_hero", widget: "string"}
+          - {label: "Portrait", name: "image_portrait", widget: "image"}
+          - {label: "Photo du cabinet", name: "image_cabinet", widget: "image"}
+          - label: "Situations de consultation"
+            name: "situations"
+            widget: "list"
+            fields:
+              - {label: "Titre", name: "titre", widget: "string"}
+              - {label: "Texte", name: "texte", widget: "text"}
+          - {label: "Qualification", name: "qualification", widget: "string"}
+          - {label: "Approche – introduction", name: "approche_intro", widget: "text"}
+          - {label: "Approche – texte", name: "approche_texte", widget: "text"}
+          - {label: "Approche – conclusion", name: "approche_fin", widget: "text"}
+          - {label: "Première rencontre", name: "premiere_rencontre", widget: "text"}
+          - {label: "Tarif individuel", name: "tarif_individuel", widget: "string"}
+          - {label: "Tarif couple", name: "tarif_couple", widget: "string"}
