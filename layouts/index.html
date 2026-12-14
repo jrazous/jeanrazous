@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $a := .Site.Data.accueil }}{{ $s := .Site.Data.paramsite }}
+<title>{{ $a.titre }} | {{ $s.title }}</title>
+<meta name="description" content="Accompagnement psychologique pour adultes et couples à Yverdon-les-Bains. Consultations au cabinet et à distance, en français et en anglais. Jean Razous.">
+
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ "favicons/favicon.ico" | relURL }}">
+<link rel="stylesheet" href="{{ "css/accueil.css" | relURL }}">
+</head>
+<body class="accueil">
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="{{ "/" | relURL }}"><span class="brand-name">{{ $s.title }}</span><span class="brand-sub">Accompagnement psychologique</span></a><nav class="main-nav" aria-label="Navigation principale"><a href="#pourquoi">Pourquoi consulter ?</a><a href="#approche">Mon approche</a><a href="#consultations">Consultations</a><a href="#articles">Articles</a><a class="button" href="#consultations">Prendre rendez-vous</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner"><div><h1>{{ $a.titre }}</h1><p>{{ $a.introduction }}</p><p>{{ $a.public }}</p><a class="button" href="#consultations">Prendre rendez-vous</a></div><figure class="hero-photo"><img src="{{ $a.image_lac | relURL }}" alt="{{ $a.alt_hero }}" width="2048" height="1536"><figcaption>{{ $a.legende_hero }}{{ if eq $a.image_lac "img/accueil/lac.jpg" }} · <a href="https://commons.wikimedia.org/wiki/File:Lac_de_Neuch%C3%A2tel.jpg">Source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">Licence</a>{{ end }}</figcaption></figure></div></section>
+<section class="section" id="pourquoi"><div class="wrap"><h2 class="section-intro">Pourquoi consulter ?</h2><div class="situations-grid">{{ range $a.situations }}<article class="situation"><h3>{{ .titre }}</h3><p>{{ .texte }}</p></article>{{ end }}</div></div></section>
+<section class="section approach" id="approche"><div class="wrap approach-grid"><img class="portrait" src="{{ $a.image_portrait | relURL }}" alt="Jean Razous au cabinet" width="1536" height="2048" loading="lazy"><div class="approach-content"><h2>Ma manière de travailler</h2><p class="qualif">{{ $a.qualification }}</p><p>{{ $a.approche_intro }}</p><p>{{ $a.approche_texte }}</p><p>{{ $a.approche_fin }}</p><a class="text-link" href="{{ "qui-suis-je/" | relURL }}">Mon parcours et mon approche →</a></div></div></section>
+<section class="section" id="consultations"><div class="wrap consult-grid"><figure class="cabinet"><img src="{{ $a.image_cabinet | relURL }}" alt="Le cabinet de Jean Razous à Yverdon-les-Bains" width="2048" height="1536" loading="lazy"><figcaption>Le cabinet à Yverdon-les-Bains</figcaption></figure><div><h2>Une première rencontre</h2><p>{{ $a.premiere_rencontre }}</p><h3 class="practical-title">Consultations</h3><ul class="rates"><li><span>Individuel</span><span>{{ $a.tarif_individuel }}</span></li><li><span>Couple</span><span>{{ $a.tarif_couple }}</span></li></ul><p class="contact-line">Au cabinet et à distance · Français / English</p><p class="contact-line">{{ trim $s.location " " }}</p><div class="contact-actions"><div class="contact-method"><a class="button secondary" href="tel:{{ replaceRE "[^+0-9]" "" $s.phone }}">Appeler</a><div class="contact-value"><a href="tel:{{ replaceRE "[^+0-9]" "" $s.phone }}">{{ trim $s.phone " " }}</a></div></div><div class="contact-method"><a class="button" href="mailto:{{ trim $s.mail " " }}">Écrire un e-mail</a><div class="contact-value"><a href="mailto:{{ trim $s.mail " " }}">{{ trim $s.mail " " }}</a></div></div></div></div></div></section>
+<section class="section articles" id="articles"><div class="wrap"><h2>Articles et réflexions</h2><div class="article-list">{{ range first 2 (where .Site.RegularPages "Section" "publications").ByDate.Reverse }}<a class="article-link" href="{{ .RelPermalink }}"><h3>{{ .Title }}</h3><span>Lire l’article →</span></a>{{ end }}</div><a class="text-link" href="{{ "publications/" | relURL }}">Toutes les publications →</a></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><div><span class="brand-name">{{ $s.title }}</span><p>Accompagnement psychologique</p></div><div><p>{{ trim $s.location " " }}</p><p><a href="mailto:{{ trim $s.mail " " }}">{{ trim $s.mail " " }}</a></p></div></div></footer>
+</body>
+</html>

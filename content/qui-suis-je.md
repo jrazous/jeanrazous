@@ -15,4 +15,4 @@ Toute personne arrive en cabinet avec son réseau relationnel (familial, profess
 
 Enfin, mon expérience auprès de Bill Cornell m'a montré que le corps du thérapeute était un outil essentiel. Mes sensations, mes émotions et mes comportements m'en disent beaucoup sur ce qui peut se passer dans la relation et peut être chez le client. J'y suis attentif. Mon corps est une boussole qui m'aide souvent à aider au mieux le client dans la direction qui est la sienne.
 
-![](https://res.cloudinary.com/dpjfqut00/w_900/v1543473134/DSCF8639.jpg)
+![Jean Razous au cabinet](/img/accueil/portrait.webp)

@@ -1,26 +1,24 @@
-<footer>
-    <div class='container padding'>
-        <p><span class='name-brand'>{{ $.Site.Data.paramsite.title }}</span><br/>
-        {{ $.Site.Data.paramsite.subtitle }} <br/>
-        <a target="_blank" href='https://www.openstreetmap.org/?mlat={{ $.Site.Data.paramsite.latitude }}&mlon={{ $.Site.Data.paramsite.longitude }}#map=18/{{ $.Site.Data.paramsite.latitude }}/{{ $.Site.Data.paramsite.longitude }}'>{{ $.Site.Data.paramsite.location }}</a><br/>
-        Numéro de Siret :  {{ $.Site.Data.paramsite.siret }}    
-        </p>
-
-        <p>
-            <strong>téléphone</strong> : <a href='tel:{{ $.Site.Data.paramsite.phone }}'>{{ $.Site.Data.paramsite.phone }}</a><br>
-            <strong>mail</strong> : <a href='mailto:{{ $.Site.Data.paramsite.mail }}'>{{ $.Site.Data.paramsite.mail }}</a>
-        </p>
-        
-        <p class='credits'>Réalisation Fabien Grignoux</p>
+ 
+{{ $s := $.Site.Data.paramsite }}
+<footer style="background:#344b3e;color:white;padding:36px 0;margin-top:48px;">
+    <div style="max-width:1180px;width:calc(100% - 48px);margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;">
+        <div>
+            <a href="{{ "/" | relURL }}" style="font-family:Georgia,serif;font-size:27px;color:white;">{{ $s.title }}</a>
+            <p>Accompagnement psychologique</p>
+        </div>
+        <div style="font-size:15px;">
+            <p><a style="color:white;" target="_blank" rel="noopener noreferrer" href="https://www.openstreetmap.org/?mlat={{ $s.latitude }}&mlon={{ $s.longitude }}#map=18/{{ $s.latitude }}/{{ $s.longitude }}">{{ $s.location }}</a></p>
+            <p><a style="color:white;" href="tel:{{ replaceRE "[^+0-9]" "" $s.phone }}">{{ trim $s.phone " " }}</a></p>
+            <p><a style="color:white;" href="mailto:{{ trim $s.mail " " }}">{{ trim $s.mail " " }}</a></p>
+        </div>
     </div>
+    <p style="text-align:center;font-size:12px;color:#d7e0d8;margin-top:24px;">Réalisation initiale : Fabien Grignoux</p>
 </footer>
-
 
 <script>
     (function() {
       var burger = document.querySelector('.burger');
       var nav = document.querySelector('#'+burger.dataset.target);
-     
       burger.addEventListener('click', function(){
         burger.classList.toggle('is-active');
         nav.classList.toggle('is-active');
@@ -32,8 +30,5 @@
 <script>
     document.addEventListener("DOMContentLoaded", yall);
 </script>
-
 <script src='https://api.mapbox.com/mapbox-gl-js/v0.50.0/mapbox-gl.js'></script>
 <link href='https://api.mapbox.com/mapbox-gl-js/v0.50.0/mapbox-gl.css' rel='stylesheet' />
-
-
