@@ -12291,3 +12291,82 @@ a {
   bottom: 0;
 }
 /*# sourceMappingURL=styles.css.map */
+/* Harmonisation avec la nouvelle page d'accueil */
+
+body.has-navbar-fixed-top {
+  background-color: #f8f6f1;
+  color: #26382f;
+}
+
+.article {
+  color: #26382f;
+  font-family: system-ui, sans-serif;
+  padding-bottom: 2rem;
+}
+
+.article .top-article .title-header-article {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: none;
+  color: #26382f;
+}
+
+.article .title-article,
+.article .subtitle-article,
+.article .text-article h2,
+.article .text-article h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  text-transform: none;
+  color: #26382f;
+}
+
+.article .description-article {
+  color: #505b52;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.article .text-article {
+  line-height: 1.75;
+}
+
+.article a {
+  color: #385342;
+}
+
+.article .publication {
+  border: 1px solid #d8ddd3;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.article .publication:hover {
+  transform: none;
+  border-color: #385342;
+}
+
+.article .publication .publication-titre {
+  background: #fffdf8;
+}
+
+.article .publication .publication-titre h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(20px, 2.2vw, 28px);
+  color: #26382f;
+  line-height: 1.25;
+}
+
+.article .text-article blockquote {
+  border-left-color: #385342;
+  font-size: 1.25em;
+  color: #505b52;
+}
+
+.article .text-article img[src="/img/accueil/portrait.webp"] {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: 2rem auto;
+}
