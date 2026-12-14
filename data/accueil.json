@@ -1,0 +1,35 @@
+{
+  "titre": "Accompagnement psychologique à Yverdon-les-Bains",
+  "introduction": "Les difficultés que nous rencontrons dans nos relations, au travail ou à certains moments de notre vie peuvent nous amener à consulter.",
+  "public": "Je reçois les adultes et les couples, au cabinet et à distance.",
+  "image_lac": "img/accueil/cabinet.webp",
+  "image_portrait": "img/accueil/portrait.webp",
+  "image_cabinet": "img/accueil/cabinet.webp",
+  "situations": [
+    {
+      "titre": "Les relations",
+      "texte": "Il arrive qu’une conversation anodine tourne au conflit, que les mêmes désaccords se répètent ou qu’il devienne difficile de trouver sa place dans une relation."
+    },
+    {
+      "titre": "Comprendre ne suffit pas toujours",
+      "texte": "On peut être convaincu d’avoir eu raison de refuser un service et se sentir coupable toute la journée. Comprendre ce qui se passe en nous ne change pas nécessairement ce que nous ressentons."
+    },
+    {
+      "titre": "Les difficultés au travail",
+      "texte": "Les exigences augmentent, les moyens ne suivent pas toujours. Certaines situations professionnelles deviennent difficiles à vivre, quels que soient les efforts que l’on fournit."
+    },
+    {
+      "titre": "Les transitions de vie",
+      "texte": "Une séparation, un deuil, un changement professionnel ou familial peuvent bouleverser nos repères."
+    }
+  ],
+  "qualification": "Conseiller psychologique · Analyste transactionnel certifié (CTA-P)",
+  "approche_intro": "Depuis 2011, j’accompagne des personnes qui rencontrent des difficultés dans leur vie personnelle, relationnelle ou professionnelle.",
+  "approche_texte": "Pour comprendre ces difficultés, je m’intéresse à l’histoire de la personne, à ce qu’elle vit aujourd’hui et aux relations dans lesquelles elle est engagée.",
+  "approche_fin": "Nous cherchons ensemble ce qui pourrait changer et ce sur quoi elle peut s’appuyer.",
+  "premiere_rencontre": "Il n’est pas nécessaire de savoir précisément ce que l’on souhaite travailler avant de prendre rendez-vous. Le premier entretien permet de faire connaissance, de parler de ce qui motive la démarche et de réfléchir ensemble à la suite.",
+  "tarif_individuel": "120 CHF · 50 min",
+  "tarif_couple": "200 CHF · 1 h 15",
+  "legende_hero": "Le cabinet à Yverdon-les-Bains",
+  "alt_hero": "Le cabinet de Jean Razous à Yverdon-les-Bains"
+}
