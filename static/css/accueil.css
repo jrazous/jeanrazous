@@ -90,3 +90,8 @@ body.accueil { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,
  .article-link { padding:22px 0; }
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+.hero-photo img {
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
