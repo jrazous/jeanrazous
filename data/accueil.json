@@ -2,7 +2,7 @@
   "titre": "Accompagnement psychologique à Yverdon-les-Bains",
   "introduction": "Les difficultés que nous rencontrons dans nos relations, au travail ou à certains moments de notre vie peuvent nous amener à consulter.",
   "public": "Je reçois les adultes et les couples, au cabinet et à distance.",
-  "image_lac": "img/accueil/cabinet.webp",
+  "image_lac": "img/accueil/lac.jpg",
   "image_portrait": "img/accueil/portrait.webp",
   "image_cabinet": "img/accueil/cabinet.webp",
   "situations": [
@@ -30,6 +30,6 @@
   "premiere_rencontre": "Il n’est pas nécessaire de savoir précisément ce que l’on souhaite travailler avant de prendre rendez-vous. Le premier entretien permet de faire connaissance, de parler de ce qui motive la démarche et de réfléchir ensemble à la suite.",
   "tarif_individuel": "120 CHF · 50 min",
   "tarif_couple": "200 CHF · 1 h 15",
-  "legende_hero": "Le cabinet à Yverdon-les-Bains",
-  "alt_hero": "Le cabinet de Jean Razous à Yverdon-les-Bains"
+  "legende_hero": "Lac de Neuchâtel à Yverdon-les-Bains — Photo : Sylvie Berney, CC BY-SA 4.0",
+  "alt_hero": "Lever de soleil sur le lac de Neuchâtel à Yverdon-les-Bains"
 }
