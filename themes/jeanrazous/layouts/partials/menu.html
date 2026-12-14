@@ -1,27 +1,25 @@
-<nav class="navbar is-light is-fixed-top">
-  <div class="container">
-    <div class="navbar-brand">
-      <a
-        class="navbar-item titleSiteMenu"
-        href=" {{ $.Site.BaseURL }}"
-        style="font-weight: bold"
-      >
-        {{ $.Site.Data.paramsite.title }}
-      </a>
-      <span class="navbar-burger burger" data-target="navMenu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </span>
+
+<nav class="navbar is-light is-fixed-top" aria-label="Navigation principale" style="background:#faf9f5;border-bottom:1px solid #d8ddd3;">
+    <div class="container">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="{{ "/" | relURL }}" style="font-family:Georgia,serif;font-size:27px;color:#26382f;">
+                {{ $.Site.Data.paramsite.title }}
+            </a>
+            <button type="button" class="navbar-burger burger" data-target="navMenu" aria-label="Ouvrir le menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div id="navMenu" class="navbar-menu">
+            <div class="navbar-end">
+                <a class="navbar-item" href="{{ "/" | relURL }}#pourquoi">Pourquoi consulter ?</a>
+                <a class="navbar-item" href="{{ "/" | relURL }}#approche">Mon approche</a>
+                <a class="navbar-item" href="{{ "/" | relURL }}#consultations">Consultations</a>
+                <a class="navbar-item" href="{{ "/" | relURL }}#articles">Articles</a>
+                <a class="navbar-item" href="{{ "blog/" | relURL }}">Blog</a>
+                <a class="navbar-item" href="{{ "/" | relURL }}#consultations" style="background:#385342;color:white;margin:8px;border-radius:3px;">Prendre rendez-vous</a>
+            </div>
+        </div>
     </div>
-    <div id="navMenu" class="navbar-menu">
-      <div class="navbar-end">
-        {{ range .Site.Pages.ByDate }} {{ if .Params.isMenu}}
-        <a class="nav-link navbar-item navbar-item" href="{{ .RelPermalink }}"
-          >{{ .LinkTitle }}</a
-        >
-        {{end}} {{ end }}
-      </div>
-    </div>
-  </div>
 </nav>
