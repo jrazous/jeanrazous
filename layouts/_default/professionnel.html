@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+{{ $a := .Site.Data.accueil }}
+{{ $s := .Site.Data.paramsite }}
+{{ $formation := eq .File.BaseFileName "formation" }}
+
+<title>{{ .Title }} | {{ $s.title }}</title>
+<meta name="description" content="{{ .Description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ "favicons/favicon.ico" | relURL }}">
+<link rel="stylesheet" href="{{ "css/accueil.css" | relURL }}">
+
+<style>
+.professional-hero {
+  background: #eeece4;
+  padding: 58px 0 48px;
+}
+.professional-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,320px);
+  gap: 60px;
+  align-items: center;
+}
+.professional-hero h1 {
+  font-size: clamp(36px,4.15vw,57px);
+}
+.professional-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+.professional-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 23px 0;
+  border-bottom: 1px solid #d8ddd3;
+}
+.professional-tabs a {
+  text-decoration: none;
+  font-size: 15px;
+}
+.professional-tabs a[aria-current="page"] {
+  font-weight: 600;
+  border-bottom: 2px solid #385342;
+}
+.professional-copy {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 46px 0 56px;
+}
+.professional-copy h2 {
+  font-size: clamp(28px,3vw,38px);
+  margin: 40px 0 15px;
+  border-top: 1px solid #d8ddd3;
+  padding-top: 32px;
+}
+.professional-copy h3 {
+  font-size: clamp(22px,2.4vw,27px);
+  margin: 28px 0 0;
+}
+.professional-copy p {
+  color: #505b52;
+  margin: 13px 0;
+}
+@media(max-width:680px) {
+  .professional-hero {
+    padding: 38px 0 32px;
+  }
+  .professional-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .professional-hero img {
+    max-width: 280px;
+  }
+  .professional-copy {
+    padding: 30px 0 42px;
+  }
+}
+</style>
+</head>
+
+<body class="accueil">
+
+<header class="site-header">
+<div class="wrap header-inner">
+  <a class="brand" href="{{ "/" | relURL }}">
+    <span class="brand-name">{{ $s.title }}</span>
+    <span class="brand-sub">Accompagnement psychologique</span>
+  </a>
+  <nav class="main-nav" aria-label="Navigation principale">
+    <a href="{{ "/" | relURL }}">Accueil</a>
+    <a href="{{ "/" | relURL }}#approche">Mon approche</a>
+    <a href="{{ "/" | relURL }}#consultations">Consultations</a>
+    <a href="{{ "/" | relURL }}#professionnels">Professionnels</a>
+    <a href="{{ "/" | relURL }}#articles">Articles</a>
+  </nav>
+</div>
+</header>
+
+<main>
+
+<section class="professional-hero">
+<div class="wrap professional-hero-grid">
+  <div>
+    <h1>{{ .Title }}</h1>
+    <p>Jean Razous · Yverdon-les-Bains · Suisse romande</p>
+    <p>
+      <a class="button" href="mailto:{{ trim $s.mail " " }}">
+        {{ if $formation }}
+          Discuter d'un projet de formation
+        {{ else }}
+          Échanger sur votre demande
+        {{ end }}
+      </a>
+    </p>
+  </div>
+  <div>
+    {{ if $formation }}
+      <img src="{{ $a.image_portrait | relURL }}" alt="Jean Razous">
+    {{ else }}
+      <img src="{{ $a.image_cabinet | relURL }}" alt="Le cabinet à Yverdon-les-Bains">
+    {{ end }}
+  </div>
+</div>
+</section>
+
+<div class="wrap">
+
+<nav class="professional-tabs" aria-label="Offres pour les professionnels">
+  <a href="{{ "formation/" | relURL }}" {{ if $formation }}aria-current="page"{{ end }}>
+    Formation
+  </a>
+  <a href="{{ "supervision/" | relURL }}" {{ if not $formation }}aria-current="page"{{ end }}>
+    Supervision et analyse des pratiques
+  </a>
+</nav>
+
+<article class="professional-copy">
+  {{ .Content }}
+</article>
+
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="wrap footer-inner">
+  <div>
+    <span class="brand-name">{{ $s.title }}</span>
+    <p>Accompagnement psychologique</p>
+  </div>
+  <div>
+    <p>{{ trim $s.location " " }}</p>
+    <p>
+      <a href="mailto:{{ trim $s.mail " " }}">
+        {{ trim $s.mail " " }}
+      </a>
+    </p>
+  </div>
+</div>
+</footer>
+
+</body>
+</html>
