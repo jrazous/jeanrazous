@@ -2,6 +2,7 @@
 title: "Formation professionnelle"
 description: "Formations et ateliers pour les professionnels et les équipes en Suisse romande. Jean Razous, Yverdon-les-Bains."
 draft: false
+layout: professionnel
 ---
 
 Je propose des ateliers et des formations pour les professionnels et les équipes qui souhaitent mieux comprendre ce qui se joue dans leurs relations de travail et trouver d'autres manières d'intervenir.
