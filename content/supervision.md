@@ -2,6 +2,7 @@
 title: "Supervision et analyse des pratiques professionnelles"
 description: "Supervision individuelle et de groupe, analyse des pratiques professionnelles et régulation d'équipe. Jean Razous, Yverdon-les-Bains, Suisse romande."
 draft: false
+layout: professionnel
 ---
 
 On peut être expérimenté dans son métier et se trouver, à certains moments, à court de ressources face à une situation. La supervision et l'analyse des pratiques offrent un espace pour reprendre ce qui s'est passé et réfléchir à sa manière d'intervenir.
