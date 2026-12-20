@@ -142,3 +142,21 @@ body.accueil { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,
     padding: 28px 0;
   }
 }
+
+
+@media (min-width: 681px) {
+  .header-inner {
+    position: relative;
+  }
+
+  .brand {
+    max-width: calc(100% - 200px);
+  }
+
+  .main-nav .button {
+    position: absolute;
+    top: 28px;
+    right: 0;
+    margin-left: 0;
+  }
+}
